@@ -3,134 +3,398 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Amine</title>
+  <title>Portfolio | Ahmed Shaltout</title>
   <link rel="stylesheet" href="stayle.css">
   <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
 </head>
+
 <body>
+
+  <!-- ===== HEADER ===== -->
   <header class="header">
-    <div class="container">
-      <h1 class="logo"><span>a</span>mine<span class="logo-s">.</span></h1>
+    <div class="container header-inner">
+      <h1 class="logo"><span>a</span>hmed<span class="logo-s">.</span></h1>
+
       <nav class="nav-list">
         <ul class="ul-list">
-          <li><a href="#home" class="active">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
         </ul>
       </nav>
+
       <div class="box-icons">
-        <p><i class='bx bxl-youtube'></i></p>
-        <p><i class='bx bxl-github'></i></p>
-        <p><i class='bx bxl-linkedin-square'></i></p>
+        <a href="#" target="_blank" aria-label="YouTube"><i class='bx bxl-youtube'></i></a>
+        <a href="https://github.com/Gamal-Cs" target="_blank" aria-label="GitHub"><i class='bx bxl-github'></i></a>
+        <a href="https://www.linkedin.com/in/ahmed-shaltout-32875726a/" target="_blank" aria-label="LinkedIn">
+          <i class='bx bxl-linkedin-square'></i>
+        </a>
       </div>
     </div>
   </header>
 
+  <!-- ===== HOME ===== -->
   <section class="home" id="home">
+    <div class="decor-circle decor-circle-1"></div>
+    <div class="decor-circle decor-circle-2"></div>
+
     <div class="container-home">
-      <img class="avatar" src="images/img.jpg" alt="avatar">
-      <div class="text-home">
-        <h4>Hi I'm Amine 👾</h4>
-        <h2>Frontend Developer</h2>
-        <h2 class="h2-home">Based in Algeria</h2>
-        <p class="p-home">I'm Amine Hamzaoui, a passionate Software Developer who enjoys understanding  <br> how systems work — from low-level logic circuits to high-level applications.</p>
+      <div class="home-left">
+        <p class="pill">MEAN Stack & Java Backend Developer</p>
+        <h4 class="home-hello">Hi, I'm Ahmed 👾</h4>
+        <h2 class="home-title">I build <span>modern</span> & scalable web experiences.</h2>
+        <h3 class="home-subtitle">Based in Egypt · Open to remote work</h3>
+
+        <p class="p-home">
+          I'm a backend-first developer who enjoys turning real-world requirements
+          into clean APIs, robust systems, and smooth frontends using Angular,
+          Node.js, MongoDB, and Spring Boot.
+        </p>
+
+        <div class="butn-hom">
+          <a href="#contact" class="btn btn-home1">
+            <i class='bx bx-send'></i> Contact me
+          </a>
+          <a href="#projects" class="btn btn-home2">
+            <i class='bx bx-code-alt'></i> My work
+          </a>
+        </div>
       </div>
-      <div class="butn-hom">
-        <button class="btn btn-home1">Contact me</button>
-        <button class="btn btn-home2">My work</button>
+
+      <div class="home-right">
+        <div class="avatar-wrapper">
+          <div class="avatar-ring"></div>
+          <img class="avatar" src="images/img.jpg" alt="Ahmed profile">
+        </div>
+
+        <div class="home-badges">
+          <div class="badge-card">
+            <i class='bx bx-server'></i>
+            <span>Backend focused</span>
+          </div>
+          <div class="badge-card">
+            <i class='bx bx-world'></i>
+            <span>Remote friendly</span>
+          </div>
+          <div class="badge-card">
+            <i class='bx bx-code-block'></i>
+            <span>Clean & scalable code</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
+  <!-- ===== ABOUT ===== -->
   <section class="info-section" id="about">
-    <h1 class="section-title">Hello, There 👋</h1>
-    <div class="info-cards">
-      <div class="card">
-        <h1>Hi there, I'm Amine</h1>
-        <p>With 2 years of experience, I have honed my skills in both frontend and backend development, creating dynamic and responsive websites.</p>
-        <img src="images/grid1.png" alt="">
-      </div>
+    <div class="container">
+      <h1 class="section-title">Hello, There 👋</h1>
+      <p class="section-intro">
+        I’m Ahmed, a MEAN Stack and Java backend developer who loves building
+        real-world products — from e-commerce systems to medical platforms and
+        reusable auth backends.
+      </p>
 
-      <div class="card">
-        <h1>Tech Stack</h1>
-        <p>I specialize in a variety of languages, frameworks, and tools that allow me to build robust and scalable applications.</p>
-        <img src="images/grid2.png" alt="">
-      </div>
+      <div class="info-cards">
 
-      <div class="card">
-        <h1>I’m flexible with time zones & locations</h1>
-        <p>I'm based in Algeria and open to remote work worldwide.</p>
-        <video src="video/glob.mp4" autoplay loop muted playsinline></video>
-        <button><i class='bx bx-send'></i> Contact Me</button>
-      </div>
+        <div class="card">
+          <h1>Who I am</h1>
+          <p>
+            I enjoy understanding how things work, turning ideas into systems,
+            and making backend logic feel simple and reliable.
+          </p>
+          <img src="images/grid1.png" alt="About illustration">
+        </div>
 
-      <div class="card">
-        <h1>My Passion for Coding</h1>
-        <p>I love solving problems and building things through code. Programming isn't just my profession—it's my passion.</p>
-        <img src="images/grid4.png" alt="">
+        <div class="card">
+          <h1>Tech Stack</h1>
+          <p>
+            Angular, TypeScript, Node.js, Express, MongoDB, MySQL, Spring Boot,
+            REST APIs, JWT, Git, Postman, Linux, Cloudinary.
+          </p>
+          <img src="images/grid2.png" alt="Tech stack illustration">
+        </div>
+
+        <div class="card">
+          <h1>Open for Remote Work</h1>
+          <p>
+            I'm based in Egypt and comfortable collaborating across time zones
+            with teams all over the world.
+          </p>
+          <video src="video/glob.mp4" autoplay loop muted playsinline></video>
+          <button class="card-btn"><i class='bx bx-send'></i> Let’s collaborate</button>
+        </div>
+
+        <div class="card">
+          <h1>Passion for Coding</h1>
+          <p>
+            I love solving problems, refactoring messy code, and designing
+            systems that feel stable, maintainable, and a little bit fun.
+          </p>
+          <img src="images/grid4.png" alt="Coding passion illustration">
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <h1 class="section-title">What I Offer 💼</h1>
+      <p class="section-intro">
+        From backend APIs to full-stack applications, here’s how I can help your next project.
+      </p>
+
+      <div class="services-container">
+
+        <div class="service-card">
+          <i class='bx bx-code-curly service-icon'></i>
+          <h2>Backend Development</h2>
+          <p>
+            Design and build secure, scalable REST APIs using Node.js, Express,
+            Spring Boot, JWT, and relational/NoSQL databases.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <i class='bx bx-layout service-icon'></i>
+          <h2>Full-Stack Web Apps</h2>
+          <p>
+            End-to-end MEAN stack applications with Angular UIs, reusable services,
+            routing, guards, and API integration.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <i class='bx bx-shield-quarter service-icon'></i>
+          <h2>Auth & Security</h2>
+          <p>
+            Implement authentication, authorization, role-based access, and
+            secure token flows using JWT and best practices.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <i class='bx bx-cloud-upload service-icon'></i>
+          <h2>Cloud & Integrations</h2>
+          <p>
+            Integrate Cloudinary, payment gateways like Stripe/PayPal, and help
+            prepare your app for production.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <i class='bx bx-data service-icon'></i>
+          <h2>Database Design</h2>
+          <p>
+            Design clean schemas, efficient queries, and data models for both
+            MongoDB and MySQL-backed systems.
+          </p>
+        </div>
+
+        <div class="service-card">
+          <i class='bx bx-bulb service-icon'></i>
+          <h2>Problem Solving</h2>
+          <p>
+            Take vague requirements and turn them into clear, structured,
+            working technical solutions.
+          </p>
+        </div>
+
       </div>
     </div>
   </section>
 
-  <section class="my-project" id="projects">
-    <h1 class="section-title">My Projects 👨‍💻</h1>
+  <!-- ===== EDUCATION ===== -->
+<section class="education-section" id="education">
+  <div class="container">
+    <h1 class="section-title">Education 🎓</h1>
+    <p class="section-intro">My academic background and technical training.</p>
 
-    <div class="project-card">
-      <div class="project-vidbox">
-        <video loop muted src="video/project1.mp4"></video>
-        <div class="hover-sign"></div>
+    <div class="edu-container">
+
+      <div class="edu-card">
+        <div class="edu-icon"><i class='bx bxs-graduation'></i></div>
+        <h2>BSc in Computer Science</h2>
+        <h4>Tanta University — 2026</h4>
+        <p>
+          Studying core Computer Science concepts including algorithms,
+          data structures, OOP, databases, software engineering, and backend development.
+        </p>
+        <ul>
+          <li>CS fundamentals & problem-solving</li>
+          <li>Database Systems (MySQL · MongoDB)</li>
+          <li>Web backend development focus</li>
+        </ul>
       </div>
-      <div class="project-info">
-        <h1>Animated <span class="gradient">Gaming</span> Website</h1>
-        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Dicta ipsam excepturi ex corrupti similique dolor nam, suscipit soluta at recusandae nulla.</p>
-        <button><i class='bx bx-link-external'></i> Website</button>
+
+      <div class="edu-card">
+        <div class="edu-icon"><i class='bx bx-certification'></i></div>
+        <h2>MEAN Stack Internship</h2>
+        <h4>Ministry of Communications & IT (MCIT)</h4>
+        <p>
+          Practical training in building real-world applications using the MEAN stack.
+        </p>
+        <ul>
+          <li>Angular · Node.js · Express</li>
+          <li>MongoDB · REST API development</li>
+          <li>Authentication (JWT) & clean architecture</li>
+        </ul>
       </div>
+
     </div>
-
-    <div class="project-card">
-      <div class="project-vidbox">
-        <video loop muted src="video/project2.mp4"></video>
-        <div class="hover-sign"></div>
-      </div>
-      <div class="project-info">
-        <h1>Modern <span class="gradient">Portfolio</span> Website</h1>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Quam modi voluptates assumenda omnis impedit veritatis soluta earum minima consequatur.</p>
-        <button><i class='bx bx-link-external'></i> Website</button>
-      </div>
-    </div>
-
-    <div class="project-card">
-      <div class="project-vidbox">
-        <video loop muted src="video/project3.mp4"></video>
-        <div class="hover-sign"></div>
-      </div>
-      <div class="project-info">
-        <h1>Movie <span class="gradient">Landing</span> Page</h1>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Maiores numquam saepe sapiente odit necessitatibus explicabo hic laudantium ipsam ducimus.</p>
-        <button><i class='bx bx-link-external'></i> Website</button>
-      </div>
-    </div>
-  </section>
-  <!-- ===== FOOTER ===== -->
-<footer>
-  <div class="footer-container">
-    <h2 class="footer-logo">Amine</h2>
-
-    <div class="footer-links">
-      <a href="#">Home</a>
-      <a href="#">About</a>
-      <a href="#">Projects</a>
-    </div>
-
-    <div class="footer-socials">
-        <p><i class='bx bxl-youtube'></i></p>
-        <p><i class='bx bxl-github'></i></p>
-        <p><i class='bx bxl-linkedin-square'></i></p>
-    </div>
-
-    <p class="footer-copy">© 2025 Amine | All Rights Reserved</p>
   </div>
-</footer>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section class="experience-section" id="experience">
+  <div class="container">
+    <h1 class="section-title">Experience 💼</h1>
+    <p class="section-intro">
+      Hands-on development experience working on real projects and systems.
+    </p>
+
+    <div class="exp-container">
+
+      <div class="exp-card">
+        <div class="exp-icon"><i class='bx bx-code-block'></i></div>
+        <h2>Backend Developer — Freelance</h2>
+        <h4>2023 — Present</h4>
+        <p>
+          Building backend systems and REST APIs for e-commerce, medical platforms,
+          and modern web applications.
+        </p>
+        <ul>
+          <li>Node.js · Express · MongoDB</li>
+          <li>Spring Boot · MySQL</li>
+          <li>JWT security & role-based access</li>
+        </ul>
+      </div>
+
+      <div class="exp-card">
+        <div class="exp-icon"><i class='bx bx-network-chart'></i></div>
+        <h2>Full-Stack Developer — Personal Projects</h2>
+        <h4>2022 — Present</h4>
+        <p>
+          Developed multiple full-stack applications involving dashboards,
+          authentication, and UI design with clean architecture.
+        </p>
+        <ul>
+          <li>MEAN stack full apps</li>
+          <li>API integrations & cloud hosting</li>
+          <li>Reusable component-based UI development</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+  <!-- ===== PROJECTS ===== -->
+  <section class="my-project" id="projects">
+    <div class="container">
+      <h1 class="section-title">My Projects 👨‍💻</h1>
+      <p class="section-intro">
+        A quick look at some of the systems and experiments I’ve been building.
+      </p>
+
+      <div class="project-card">
+        <div class="project-vidbox">
+          <video loop muted src="video/project1.mp4"></video>
+          <div class="hover-sign"><i class='bx bx-play-circle'></i></div>
+        </div>
+
+        <div class="project-info">
+          <h1>Shopping Cart <span class="gradient">MEAN</span> App</h1>
+          <p>
+            E-commerce system with authentication, product management, cart,
+            orders, and role-based access, built with the MEAN stack.
+          </p>
+          <div class="project-tags">
+            <span>Angular</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span>
+          </div>
+          <button class="project-btn"><i class='bx bx-link-external'></i> View project</button>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-vidbox">
+          <video loop muted src="video/project2.mp4"></video>
+          <div class="hover-sign"><i class='bx bx-play-circle'></i></div>
+        </div>
+
+        <div class="project-info">
+          <h1>Medical <span class="gradient">API</span> System</h1>
+          <p>
+            Spring Boot backend for appointments, doctors, patients, billing,
+            and payment integration, ready for production.
+          </p>
+          <div class="project-tags">
+            <span>Spring Boot</span><span>MySQL</span><span>REST API</span><span>JWT</span>
+          </div>
+          <button class="project-btn"><i class='bx bx-link-external'></i> View code</button>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-vidbox">
+          <video loop muted src="video/project3.mp4"></video>
+          <div class="hover-sign"><i class='bx bx-play-circle'></i></div>
+        </div>
+
+        <div class="project-info">
+          <h1>Instagram-like <span class="gradient">API</span></h1>
+          <p>
+            Node.js backend for posts, comments, likes, and Cloudinary-based
+            media uploads, ready for any frontend.
+          </p>
+          <div class="project-tags">
+            <span>Node.js</span><span>Express</span><span>MongoDB</span><span>Cloudinary</span>
+          </div>
+          <button class="project-btn"><i class='bx bx-link-external'></i> View code</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT (inside footer visually) ===== -->
+  <footer id="contact">
+    <div class="footer-container">
+
+      <div class="footer-main">
+        <h2 class="footer-logo">Ahmed</h2>
+        <p class="footer-text">
+          Let’s build something great together — APIs, dashboards, or full-stack apps.
+        </p>
+        <a class="footer-mail" href="mailto:asd.7shaltwatz@gmail.com">
+          <i class='bx bx-envelope'></i> asd.7shaltwatz@gmail.com
+        </a>
+      </div>
+
+      <div class="footer-links">
+        <h4>Navigate</h4>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+      </div>
+
+      <div class="footer-socials">
+        <h4>Social</h4>
+        <div class="footer-social-icons">
+          <a href="#" target="_blank"><i class='bx bxl-youtube'></i></a>
+          <a href="https://github.com/Gamal-Cs" target="_blank"><i class='bx bxl-github'></i></a>
+          <a href="https://www.linkedin.com/in/ahmed-shaltout-32875726a/" target="_blank"><i class='bx bxl-linkedin-square'></i></a>
+        </div>
+        <p class="footer-copy">© 2025 Ahmed Shaltout · All Rights Reserved</p>
+      </div>
+
+    </div>
+  </footer>
+
   <script src="main.js"></script>
 </body>
 </html>
